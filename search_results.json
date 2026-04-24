@@ -1,0 +1,362 @@
+[
+    {
+        "hidden_dim": 512,
+        "initial_lr": 0.05,
+        "l2_reg": 0.001,
+        "best_val_acc": 0.4962962962962963
+    },
+    {
+        "hidden_dim": 512,
+        "initial_lr": 0.05,
+        "l2_reg": 0.0,
+        "best_val_acc": 0.49382716049382713
+    },
+    {
+        "hidden_dim": 512,
+        "initial_lr": 0.01,
+        "l2_reg": 0.01,
+        "best_val_acc": 0.48246913580246914
+    },
+    {
+        "hidden_dim": 512,
+        "initial_lr": 0.05,
+        "l2_reg": 0.005,
+        "best_val_acc": 0.4819753086419753
+    },
+    {
+        "hidden_dim": 512,
+        "initial_lr": 0.01,
+        "l2_reg": 0.001,
+        "best_val_acc": 0.48148148148148145
+    },
+    {
+        "hidden_dim": 512,
+        "initial_lr": 0.01,
+        "l2_reg": 0.005,
+        "best_val_acc": 0.48148148148148145
+    },
+    {
+        "hidden_dim": 512,
+        "initial_lr": 0.01,
+        "l2_reg": 0.0,
+        "best_val_acc": 0.4812345679012346
+    },
+    {
+        "hidden_dim": 256,
+        "initial_lr": 0.05,
+        "l2_reg": 0.01,
+        "best_val_acc": 0.47703703703703704
+    },
+    {
+        "hidden_dim": 256,
+        "initial_lr": 0.01,
+        "l2_reg": 0.005,
+        "best_val_acc": 0.47333333333333333
+    },
+    {
+        "hidden_dim": 256,
+        "initial_lr": 0.01,
+        "l2_reg": 0.001,
+        "best_val_acc": 0.4711111111111111
+    },
+    {
+        "hidden_dim": 128,
+        "initial_lr": 0.01,
+        "l2_reg": 0.0,
+        "best_val_acc": 0.47086419753086417
+    },
+    {
+        "hidden_dim": 256,
+        "initial_lr": 0.01,
+        "l2_reg": 0.01,
+        "best_val_acc": 0.4703703703703704
+    },
+    {
+        "hidden_dim": 128,
+        "initial_lr": 0.01,
+        "l2_reg": 0.001,
+        "best_val_acc": 0.4696296296296296
+    },
+    {
+        "hidden_dim": 512,
+        "initial_lr": 0.05,
+        "l2_reg": 0.01,
+        "best_val_acc": 0.4674074074074074
+    },
+    {
+        "hidden_dim": 256,
+        "initial_lr": 0.01,
+        "l2_reg": 0.0,
+        "best_val_acc": 0.46641975308641975
+    },
+    {
+        "hidden_dim": 256,
+        "initial_lr": 0.05,
+        "l2_reg": 0.0,
+        "best_val_acc": 0.46617283950617283
+    },
+    {
+        "hidden_dim": 128,
+        "initial_lr": 0.01,
+        "l2_reg": 0.005,
+        "best_val_acc": 0.4622222222222222
+    },
+    {
+        "hidden_dim": 128,
+        "initial_lr": 0.01,
+        "l2_reg": 0.01,
+        "best_val_acc": 0.4550617283950617
+    },
+    {
+        "hidden_dim": 512,
+        "initial_lr": 0.005,
+        "l2_reg": 0.01,
+        "best_val_acc": 0.4533333333333333
+    },
+    {
+        "hidden_dim": 512,
+        "initial_lr": 0.005,
+        "l2_reg": 0.005,
+        "best_val_acc": 0.45209876543209876
+    },
+    {
+        "hidden_dim": 256,
+        "initial_lr": 0.005,
+        "l2_reg": 0.005,
+        "best_val_acc": 0.4498765432098765
+    },
+    {
+        "hidden_dim": 256,
+        "initial_lr": 0.005,
+        "l2_reg": 0.0,
+        "best_val_acc": 0.44962962962962966
+    },
+    {
+        "hidden_dim": 512,
+        "initial_lr": 0.005,
+        "l2_reg": 0.0,
+        "best_val_acc": 0.44962962962962966
+    },
+    {
+        "hidden_dim": 512,
+        "initial_lr": 0.005,
+        "l2_reg": 0.001,
+        "best_val_acc": 0.44938271604938274
+    },
+    {
+        "hidden_dim": 256,
+        "initial_lr": 0.005,
+        "l2_reg": 0.001,
+        "best_val_acc": 0.44864197530864197
+    },
+    {
+        "hidden_dim": 256,
+        "initial_lr": 0.005,
+        "l2_reg": 0.01,
+        "best_val_acc": 0.44814814814814813
+    },
+    {
+        "hidden_dim": 128,
+        "initial_lr": 0.005,
+        "l2_reg": 0.005,
+        "best_val_acc": 0.4469135802469136
+    },
+    {
+        "hidden_dim": 128,
+        "initial_lr": 0.005,
+        "l2_reg": 0.001,
+        "best_val_acc": 0.44592592592592595
+    },
+    {
+        "hidden_dim": 128,
+        "initial_lr": 0.005,
+        "l2_reg": 0.0,
+        "best_val_acc": 0.4454320987654321
+    },
+    {
+        "hidden_dim": 128,
+        "initial_lr": 0.005,
+        "l2_reg": 0.01,
+        "best_val_acc": 0.44222222222222224
+    },
+    {
+        "hidden_dim": 256,
+        "initial_lr": 0.05,
+        "l2_reg": 0.001,
+        "best_val_acc": 0.4345679012345679
+    },
+    {
+        "hidden_dim": 256,
+        "initial_lr": 0.05,
+        "l2_reg": 0.005,
+        "best_val_acc": 0.43037037037037035
+    },
+    {
+        "hidden_dim": 128,
+        "initial_lr": 0.05,
+        "l2_reg": 0.01,
+        "best_val_acc": 0.40987654320987654
+    },
+    {
+        "hidden_dim": 512,
+        "initial_lr": 0.1,
+        "l2_reg": 0.001,
+        "best_val_acc": 0.39728395061728394
+    },
+    {
+        "hidden_dim": 256,
+        "initial_lr": 0.001,
+        "l2_reg": 0.005,
+        "best_val_acc": 0.3874074074074074
+    },
+    {
+        "hidden_dim": 256,
+        "initial_lr": 0.001,
+        "l2_reg": 0.001,
+        "best_val_acc": 0.38641975308641974
+    },
+    {
+        "hidden_dim": 256,
+        "initial_lr": 0.001,
+        "l2_reg": 0.0,
+        "best_val_acc": 0.3854320987654321
+    },
+    {
+        "hidden_dim": 256,
+        "initial_lr": 0.001,
+        "l2_reg": 0.01,
+        "best_val_acc": 0.3844444444444444
+    },
+    {
+        "hidden_dim": 128,
+        "initial_lr": 0.001,
+        "l2_reg": 0.001,
+        "best_val_acc": 0.3760493827160494
+    },
+    {
+        "hidden_dim": 128,
+        "initial_lr": 0.001,
+        "l2_reg": 0.005,
+        "best_val_acc": 0.37555555555555553
+    },
+    {
+        "hidden_dim": 128,
+        "initial_lr": 0.001,
+        "l2_reg": 0.01,
+        "best_val_acc": 0.37530864197530867
+    },
+    {
+        "hidden_dim": 512,
+        "initial_lr": 0.001,
+        "l2_reg": 0.0,
+        "best_val_acc": 0.3745679012345679
+    },
+    {
+        "hidden_dim": 512,
+        "initial_lr": 0.001,
+        "l2_reg": 0.001,
+        "best_val_acc": 0.37407407407407406
+    },
+    {
+        "hidden_dim": 512,
+        "initial_lr": 0.001,
+        "l2_reg": 0.005,
+        "best_val_acc": 0.37333333333333335
+    },
+    {
+        "hidden_dim": 512,
+        "initial_lr": 0.001,
+        "l2_reg": 0.01,
+        "best_val_acc": 0.37061728395061727
+    },
+    {
+        "hidden_dim": 128,
+        "initial_lr": 0.05,
+        "l2_reg": 0.001,
+        "best_val_acc": 0.3691358024691358
+    },
+    {
+        "hidden_dim": 128,
+        "initial_lr": 0.05,
+        "l2_reg": 0.005,
+        "best_val_acc": 0.36864197530864196
+    },
+    {
+        "hidden_dim": 128,
+        "initial_lr": 0.001,
+        "l2_reg": 0.0,
+        "best_val_acc": 0.33185185185185184
+    },
+    {
+        "hidden_dim": 256,
+        "initial_lr": 0.1,
+        "l2_reg": 0.005,
+        "best_val_acc": 0.3308641975308642
+    },
+    {
+        "hidden_dim": 128,
+        "initial_lr": 0.05,
+        "l2_reg": 0.0,
+        "best_val_acc": 0.32123456790123456
+    },
+    {
+        "hidden_dim": 512,
+        "initial_lr": 0.1,
+        "l2_reg": 0.0,
+        "best_val_acc": 0.30592592592592593
+    },
+    {
+        "hidden_dim": 256,
+        "initial_lr": 0.1,
+        "l2_reg": 0.01,
+        "best_val_acc": 0.26049382716049385
+    },
+    {
+        "hidden_dim": 256,
+        "initial_lr": 0.1,
+        "l2_reg": 0.0,
+        "best_val_acc": 0.2580246913580247
+    },
+    {
+        "hidden_dim": 512,
+        "initial_lr": 0.1,
+        "l2_reg": 0.005,
+        "best_val_acc": 0.2511111111111111
+    },
+    {
+        "hidden_dim": 512,
+        "initial_lr": 0.1,
+        "l2_reg": 0.01,
+        "best_val_acc": 0.24567901234567902
+    },
+    {
+        "hidden_dim": 256,
+        "initial_lr": 0.1,
+        "l2_reg": 0.001,
+        "best_val_acc": 0.2195061728395062
+    },
+    {
+        "hidden_dim": 128,
+        "initial_lr": 0.1,
+        "l2_reg": 0.0,
+        "best_val_acc": 0.1111111111111111
+    },
+    {
+        "hidden_dim": 128,
+        "initial_lr": 0.1,
+        "l2_reg": 0.001,
+        "best_val_acc": 0.1111111111111111
+    },
+    {
+        "hidden_dim": 128,
+        "initial_lr": 0.1,
+        "l2_reg": 0.005,
+        "best_val_acc": 0.1111111111111111
+    },
+    {
+        "hidden_dim": 128,
+        "initial_lr": 0.1,
+        "l2_reg": 0.01,
+        "best_val_acc": 0.1111111111111111
+    }
+]
